@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Debugging - AI Code Learning Assistant</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>AI-Powered Code Learning and Debugging Assistant</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="analysis.html">Code Analysis</a></li>
+                <li><a href="debugging.html" class="active">Debugging</a></li>
+                <li><a href="exercises.html">Exercises</a></li>
+                <li><a href="tutorials.html">Tutorials</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Automated Error Detection and Debugging Suggestions</h2>
+            <p>Paste your code below to detect errors and get debugging suggestions.</p>
+            <label for="debug-code-input">Enter your code:</label>
+            <textarea id="debug-code-input" rows="10" placeholder="Paste your code here..."></textarea>
+            <button id="debug-btn">Debug Code</button>
+            <div id="debug-result" class="result" style="display: none;"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 AI Code Learning Assistant</p>
+    </footer>
+    <script src="debugging.js"></script>
+</body>
+</html>
